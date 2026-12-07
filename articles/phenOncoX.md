@@ -33,7 +33,7 @@ oncotree <- phenOncoX::get_tree(
 nrow(oncotree$records)
 ```
 
-    [1] 265
+    [1] 266
 
 ``` r
 
@@ -67,7 +67,7 @@ oncoterms <- phenOncoX::get_terms(
 nrow(oncoterms$records)
 ```
 
-    [1] 27535
+    [1] 32013
 
   
   
@@ -90,38 +90,38 @@ as.data.frame(oncoterms$records |>
 ```
 
                     primary_site num_terms
-    1                   Lymphoid      4625
-    2                Soft Tissue      2839
-    3              Head and Neck      2602
-    4                  CNS/Brain      2468
-    5                       Skin      1883
-    6                    Myeloid      1673
-    7                       Lung      1195
-    8               Colon/Rectum      1122
-    9       Ovary/Fallopian Tube       939
-    10                    Breast       819
-    11         Esophagus/Stomach       759
-    12                      Bone       679
-    13     Bladder/Urinary Tract       497
-    14                    Uterus       484
-    15                     Liver       475
-    16                    Kidney       472
-    17 Peripheral Nervous System       468
-    18                  Pancreas       366
-    19             Biliary Tract       357
-    20                    Cervix       287
-    21                       Eye       270
-    22              Vulva/Vagina       269
-    23                   Thyroid       259
-    24                    Testis       243
-    25                  Prostate       226
-    26             Other/Unknown       187
-    27                    Pleura       135
-    28                Peritoneum       110
-    29                    Thymus        95
-    30             Adrenal Gland        94
-    31                     Penis        64
-    32          Ampulla of Vater        47
+    1                   Lymphoid      4980
+    2                Soft Tissue      3228
+    3              Head and Neck      3091
+    4                  CNS/Brain      2998
+    5                    Myeloid      2158
+    6                       Skin      2066
+    7                       Lung      1790
+    8               Colon/Rectum      1163
+    9       Ovary/Fallopian Tube       967
+    10                      Bone       871
+    11                    Breast       863
+    12         Esophagus/Stomach       835
+    13                     Liver       778
+    14     Bladder/Urinary Tract       573
+    15                    Uterus       542
+    16 Peripheral Nervous System       523
+    17                    Kidney       519
+    18             Biliary Tract       436
+    19                  Pancreas       394
+    20                    Cervix       381
+    21                       Eye       348
+    22              Vulva/Vagina       285
+    23                   Thyroid       272
+    24                    Testis       254
+    25             Other/Unknown       249
+    26                  Prostate       242
+    27                    Pleura       171
+    28                Peritoneum       117
+    29                    Thymus       115
+    30             Adrenal Gland        88
+    31                     Penis        66
+    32          Ampulla of Vater        51
 
 ### Terms relevant for prostate cancer
 
@@ -172,13 +172,13 @@ prostate_terms_table <- reactable::reactable(
 sessionInfo()
 ```
 
-    R version 4.6.1 (2026-06-24)
+    R version 4.6.2 (2026-10-29)
     Platform: x86_64-pc-linux-gnu
-    Running under: Ubuntu 24.04.5 LTS
+    Running under: Ubuntu 26.04.1 LTS
 
     Matrix products: default
     BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3
-    LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so;  LAPACK version 3.12.0
+    LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
 
     locale:
      [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8
@@ -193,16 +193,16 @@ sessionInfo()
     [1] stats     graphics  grDevices utils     datasets  methods   base
 
     loaded via a namespace (and not attached):
-     [1] jsonlite_2.0.0    dplyr_1.2.1       compiler_4.6.1    crayon_1.5.3
-     [5] tidyselect_1.2.1  phenOncoX_1.2.7   yaml_2.3.12       fastmap_1.2.0
-     [9] R6_2.6.1          generics_0.1.4    curl_8.1.0        knitr_1.52
+     [1] jsonlite_2.0.0    dplyr_1.2.1       compiler_4.6.2    crayon_1.5.3
+     [5] tidyselect_1.2.1  phenOncoX_1.2.8   yaml_2.3.12       fastmap_1.2.0
+     [9] R6_2.6.1          generics_0.1.4    curl_8.2.0        knitr_1.52
     [13] htmlwidgets_1.6.4 tibble_3.3.1      reactable_0.4.5   pillar_1.11.1
-    [17] rlang_1.3.0       lgr_0.5.2         reactR_0.6.1      xfun_0.62
-    [21] fs_2.1.0          otel_0.2.0        cli_3.6.6         withr_3.0.3
+    [17] rlang_1.3.0       lgr_0.5.2         reactR_0.6.1      xfun_0.63
+    [21] fs_2.1.0          otel_0.3.0        cli_3.6.6         withr_3.0.3
     [25] magrittr_2.0.5    crosstalk_1.2.2   digest_0.6.39     lifecycle_1.0.5
-    [29] vctrs_0.7.3       evaluate_1.0.5    gargle_1.6.1      glue_1.8.1
-    [33] googledrive_2.1.2 rmarkdown_2.32    purrr_1.2.2       httr_1.4.9
-    [37] tools_4.6.1       pkgconfig_2.0.3   htmltools_0.5.9  
+    [29] vctrs_0.7.3       evaluate_1.0.5    gargle_1.7.0      glue_1.8.1
+    [33] googledrive_2.2.0 rmarkdown_2.32    purrr_1.2.2       httr_1.4.9
+    [37] tools_4.6.2       pkgconfig_2.0.3   htmltools_0.5.9  
 
   
   
