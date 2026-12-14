@@ -67,7 +67,7 @@ oncoterms <- phenOncoX::get_terms(
 nrow(oncoterms$records)
 ```
 
-    [1] 32013
+    [1] 27605
 
   
   
@@ -90,38 +90,38 @@ as.data.frame(oncoterms$records |>
 ```
 
                     primary_site num_terms
-    1                   Lymphoid      4980
-    2                Soft Tissue      3228
-    3              Head and Neck      3091
-    4                  CNS/Brain      2998
-    5                    Myeloid      2158
-    6                       Skin      2066
-    7                       Lung      1790
-    8               Colon/Rectum      1163
-    9       Ovary/Fallopian Tube       967
-    10                      Bone       871
-    11                    Breast       863
-    12         Esophagus/Stomach       835
-    13                     Liver       778
-    14     Bladder/Urinary Tract       573
-    15                    Uterus       542
-    16 Peripheral Nervous System       523
-    17                    Kidney       519
-    18             Biliary Tract       436
-    19                  Pancreas       394
-    20                    Cervix       381
-    21                       Eye       348
-    22              Vulva/Vagina       285
-    23                   Thyroid       272
-    24                    Testis       254
-    25             Other/Unknown       249
-    26                  Prostate       242
-    27                    Pleura       171
-    28                Peritoneum       117
-    29                    Thymus       115
+    1                   Lymphoid      4543
+    2                Soft Tissue      2820
+    3              Head and Neck      2652
+    4                  CNS/Brain      2486
+    5                       Skin      1924
+    6                    Myeloid      1642
+    7                       Lung      1251
+    8               Colon/Rectum      1117
+    9       Ovary/Fallopian Tube       947
+    10                    Breast       841
+    11         Esophagus/Stomach       801
+    12                      Bone       610
+    13                    Uterus       513
+    14     Bladder/Urinary Tract       503
+    15                    Kidney       474
+    16 Peripheral Nervous System       473
+    17                     Liver       456
+    18                  Pancreas       381
+    19             Biliary Tract       365
+    20                       Eye       270
+    21              Vulva/Vagina       268
+    22                   Thyroid       254
+    23                    Cervix       251
+    24                    Testis       241
+    25                  Prostate       239
+    26             Other/Unknown       215
+    27                    Pleura       156
+    28                Peritoneum       115
+    29                    Thymus       110
     30             Adrenal Gland        88
-    31                     Penis        66
-    32          Ampulla of Vater        51
+    31                     Penis        63
+    32          Ampulla of Vater        48
 
 ### Terms relevant for prostate cancer
 
@@ -194,13 +194,13 @@ sessionInfo()
 
     loaded via a namespace (and not attached):
      [1] jsonlite_2.0.0    dplyr_1.2.1       compiler_4.6.2    crayon_1.5.3
-     [5] tidyselect_1.2.1  phenOncoX_1.2.8   yaml_2.3.12       fastmap_1.2.0
-     [9] R6_2.6.1          generics_0.1.4    curl_8.2.0        knitr_1.52
+     [5] tidyselect_1.2.1  phenOncoX_1.2.9   yaml_2.3.12       fastmap_1.2.0
+     [9] R6_2.6.1          generics_0.1.4    curl_8.3.0        knitr_1.52
     [13] htmlwidgets_1.6.4 tibble_3.3.1      reactable_0.4.5   pillar_1.11.1
     [17] rlang_1.3.0       lgr_0.5.2         reactR_0.6.1      xfun_0.63
     [21] fs_2.1.0          otel_0.3.0        cli_3.6.6         withr_3.0.3
     [25] magrittr_2.0.5    crosstalk_1.2.2   digest_0.6.39     lifecycle_1.0.5
-    [29] vctrs_0.7.3       evaluate_1.0.5    gargle_1.7.0      glue_1.8.1
+    [29] vctrs_0.7.4       evaluate_1.0.5    gargle_1.7.0      glue_1.8.1
     [33] googledrive_2.2.0 rmarkdown_2.32    purrr_1.2.2       httr_1.4.9
     [37] tools_4.6.2       pkgconfig_2.0.3   htmltools_0.5.9  
 

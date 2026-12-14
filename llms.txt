@@ -44,7 +44,7 @@ cross-mappings with phenotype terms from
 [DO](https://disease-ontology.org/), and the [ICD10
 classification](https://www.who.int/standards/classifications/classification-of-diseases).
 
-As of early December 2026, the following ontology versions are used to
+As of mid December 2026, the following ontology versions are used to
 create the mapping:
 
 - OncoTree (2025_10_03)
