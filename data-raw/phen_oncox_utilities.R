@@ -1407,7 +1407,11 @@ map_umls <- function(
   
   umls_rel <- dplyr::bind_rows(
     umls_rel_1, umls_rel_2) |>
-    dplyr::filter(REL == "CHD" & SUPPRESS == "N") |>
+    ## MONDO hierarchy links (as distributed by MedGen) are excluded: tumor
+    ## sites are propagated to all descendants of a concept, and erroneous
+    ## links (e.g. renal cell carcinoma -> adrenal carcinoma) spread sites
+    ## across unrelated subtrees. Links also given by other sources are kept
+    dplyr::filter(REL == "CHD" & SUPPRESS == "N" & SAB != "MONDO") |>
     dplyr::select(CUI1,CUI2) |>
     dplyr::distinct()
   umls_rel <- dplyr::rename(
